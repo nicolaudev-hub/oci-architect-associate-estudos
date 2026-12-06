@@ -24,11 +24,12 @@ Clientes (B2C) --> Consumidores --> Apps publicas e com cadastro proprio
 
 4 capacidades centrais do OCI IAM com domínios
 
-#	Capacidade	Pergunta que responde
-1	Autenticação de entrada e SSO (inbound)	Como os usuários entram no IAM? (login social, federação, AD, MFA)
-2	Repositório e ciclo de vida de identidades (identity store & lifecycle)	Como os usuários são criados, sincronizados e removidos?
-3	Autenticação de saída e SSO (outbound)	Como o IAM leva o usuário para outras aplicações (SaaS, sistemas internos, Linux, VPN)?
-4	Autorização com políticas	O que cada um pode fazer nos recursos da OCI?
+| # | Capacidade | Pergunta que responde |
+|---|---|---|
+| 1 | Autenticação de entrada e SSO (*inbound*) | Como os usuários entram no IAM? (login social, federação, AD, MFA) |
+| 2 | Repositório e ciclo de vida de identidades | Como os usuários são criados, sincronizados e removidos? |
+| 3 | Autenticação de saída e SSO (*outbound*) | Como o IAM leva o usuário para outras aplicações (SaaS, Linux, VPN)? |
+| 4 | Autorização com políticas | O que cada um pode fazer nos recursos da OCI? |
 
 ## Pontos de atenção
 <!-- Pegadinhas, limites e erros comuns. -->
