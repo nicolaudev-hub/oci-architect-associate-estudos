@@ -21,7 +21,7 @@ commit por aula, e entra na `main` por Pull Request revisado.
 ## ✅ Progresso
 ### IAM
 - [x] 01 · Visão geral do gerenciamento de identidade e acesso
-- [ ] 02 · IAM: conceitos básicos
+- [x] 02 · IAM: conceitos básicos
 - [ ] 03 · IAM: avançado
 - [ ] 04 · Dica do especialista 1
 ### Redes
