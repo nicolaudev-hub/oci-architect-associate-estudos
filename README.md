@@ -22,10 +22,10 @@ commit por aula, e entra na `main` por Pull Request revisado.
 ### IAM
 - [x] 01 · Visão geral do gerenciamento de identidade e acesso
 - [x] 02 · IAM: conceitos básicos
-- [ ] 03 · IAM: avançado
-- [ ] 04 · Dica do especialista 1
+- [x] 03 · IAM: avançado
+- [x] 04 · Dica do especialista 1
 ### Redes
-- [ ] 05 · Rede virtual em nuvem (VCN)
+- [x] 05 · Rede virtual em nuvem (VCN)
 - [ ] 06 · Gerenciamento de IP
 - [ ] 07 · Conectividade
 - [ ] 08 · Dica do especialista 2
