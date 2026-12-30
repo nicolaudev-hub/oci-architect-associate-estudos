@@ -26,19 +26,19 @@ commit por aula, e entra na `main` por Pull Request revisado.
 - [x] 04 · Dica do especialista 1
 ### Redes
 - [x] 05 · Rede virtual em nuvem (VCN)
-- [ ] 06 · Gerenciamento de IP
-- [ ] 07 · Conectividade
-- [ ] 08 · Dica do especialista 2
-- [ ] 09 · Balanceador de carga
-- [ ] 10 · Gerenciamento de DNS
-- [ ] 11 · Central de Comando de Rede
-- [ ] 12 · Dica do especialista 3
+- [x] 06 · Gerenciamento de IP
+- [x] 07 · Conectividade
+- [x] 08 · Dica do especialista 2
+- [x] 09 · Balanceador de carga
+- [x] 10 · Gerenciamento de DNS
+- [x] 11 · Central de Comando de Rede
+- [x] 12 · Dica do especialista 3
 ### Computação
-- [ ] 13 · Computação: noções básicas
-- [ ] 14 · Computação: avançado
+- [x] 13 · Computação: noções básicas
+- [x] 14 · Computação: avançado
 ### Armazenamento
-- [ ] 15 · Object Storage: noções básicas
-- [ ] 16 · Dica do especialista 4
+- [x] 15 · Object Storage: noções básicas
+- [x] 16 · Dica do especialista 4
 - [ ] 17 · Object Storage: avançado
 - [ ] 18 · Block Storage: noções básicas
 - [ ] 19 · Block Storage: avançado
